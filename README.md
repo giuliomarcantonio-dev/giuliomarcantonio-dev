@@ -73,8 +73,13 @@ problem-solving skills, strategic planning, decision-making
 under pressure and continuous self-improvement — skills
 that I also apply to software development.
 
-Link Fide : https://ratings.fide.com/profile/552061906
+
+[![FIDE Profile](https://img.shields.io/badge/FIDE-1773_Elo-333333?style=for-the-badge&logo=lichess&logoColor=white)](https://ratings.fide.com/profile/552061906)
 
 ## 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([(https://www.linkedin.com/in/giulio-marcantonio-880329212/))]
+
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giulio-marcantonio-880329212/)
+

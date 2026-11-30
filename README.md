@@ -26,38 +26,6 @@ I am passionate about software development, backend technologies, algorithms and
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
-## 📚 Currently Learning
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-- Backend web development
-- Django ORM
-- Database integration
-- Web application architecture
-- Content Management Systems development
-
-## 🎓 University Thesis
-
-**Optimizing Nozzle Travel Time in Proton Therapy**
-
-Development and refactoring of a modular Python pipeline for combinatorial optimization, graph generation and integration of optimization solvers.
-
-Technologies: Python, NumPy, NetworkX, Matplotlib.
-
-## 📂 Projects
-
-- **E-commerce Web Application** — University web development project.
-- **Web Engineering Group Project** — Collaborative academic project.
-- **Nozzle Travel Time Optimization** — Bachelor's thesis project, repository coming soon.
-
-## 🎯 Career Interests
-
-- Python Development
-- Backend Development
-- Django
-- Content Management Systems
-- Software Engineering
 
 ## ♟️ Competitive Chess
 
@@ -67,12 +35,6 @@ competitive chess player.
 - FIDE Standard Rating: 1773
 - Active participant in official chess tournaments
 - Strong interest in strategic thinking and positional play
-
-Competitive chess helps me develop analytical thinking,
-problem-solving skills, strategic planning, decision-making
-under pressure and continuous self-improvement — skills
-that I also apply to software development.
-
 
 [![FIDE Profile](https://img.shields.io/badge/FIDE-1773_Elo-333333?style=for-the-badge&logo=lichess&logoColor=white)](https://ratings.fide.com/profile/552061906)
 
